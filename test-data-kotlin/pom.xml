@@ -31,6 +31,11 @@
                 <artifactId>kotlin-maven-plugin</artifactId>
                 <version>${version.kotlin}</version>
                 <extensions>true</extensions>
+                <configuration>
+                    <args>
+                        <arg>-Xallow-pre-17-runtime-jdk</arg>
+                    </args>
+                </configuration>
             </plugin>
         </plugins>
     </build>
